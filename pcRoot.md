@@ -1,8 +1,8 @@
-* All
->**description:** 查询所有构件类型根 
-**url:** api/pcroot/all/{{version}} 
-**Method:** GET 
-**params:** 
+# All
+description: 查询所有构件类型根 
+url: api/pcroot/all/{{version}} 
+Method: GET 
+params:
 >>{ 
 skip: [null/number], ***跳过数量***
 take: [number], ***返回数量***
